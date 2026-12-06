@@ -52,9 +52,7 @@ Anything already installed is brought up to date instead: CLIs upgrade, marketpl
 | | `web-tool-setup` | Checks and installs the pack's CLIs and sign-ins |
 | | `octen-search` | Web and news search, multi-angle surveys (default search) |
 | | `octen-extract` | Reads URLs as markdown or query-focused highlights (default reader) |
-| | `tavily-map`, `tavily-crawl` | Lists a site's URLs; crawls a site to markdown |
-| | `tavily-search`, `tavily-extract`, `tavily-research`, `tavily-dynamic-search` | Tavily fallbacks for search, reading and research |
-| | `tavily-cli`, `tavily-best-practices` | Tavily CLI setup; reference for Tavily integrations |
+| | `tavily` | Maps and crawls sites; Tavily fallbacks for search, reading and research; CLI setup and SDK reference |
 
 web-tool-routing also installs Parallel's `parallel-deep-research`, `parallel-findall`, `parallel-data-enrichment`,
 `parallel-monitor` and `parallel-cli-setup` for non-Claude agents (Claude Code gets them from the Parallel plugin).
