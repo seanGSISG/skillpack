@@ -31,9 +31,8 @@ Anything already installed is brought up to date instead: CLIs upgrade, marketpl
 
 | Pack | Skill | What it does |
 |---|---|---|
-| babysit | `babysit` | Takes a PR from opened to merged: reviews, fixes, a scripted merge gate |
 | council | `council`, `sol-loop`, `council-setup` | Cross-provider code review in a bounded loop, with a findings ledger |
-| ship | `full-send`, `full-stop`, `pre-push-review`, `file-pr`, `takeover`, `modernize`, `leaving-pr-comments` | Takes a change to a merged PR, on top of babysit and council |
+| ship | `argus-local`, `full-send`, `full-stop`, `file-pr`, `write-pr-description`, `babysit`, `takeover`, `modernize`, `leaving-pr-comments` | The whole PR flow: Argus review run locally before the push, filing, review rounds and the merge gate; `--cross` needs council |
 | fastapi-best-practices | `fastapi` | The FastAPI team's own conventions (vendored official skill) |
 | | `fastapi-app-patterns` | Settings, lifespan, database sessions, Entra ID/JWT auth, tests |
 | herdr-ops | `herdr-ops` | Runs and drives terminal work and agents on spark, cachy and dh01 through Herdr |
@@ -44,10 +43,8 @@ Anything already installed is brought up to date instead: CLIs upgrade, marketpl
 | go-best-practices | `go-best-practices` | Production Go: lifecycle, concurrency, config, testing, CI |
 | orca-pipeline | `orca-pipeline` | Runs plan → research → waves → parallel agents in Orca, each change reviewed by a different model |
 | pack-author | `pack-author` | Builds, registers and releases packs for skillpack and cc-plugins |
-| quick-review | `quick-review` | Quick independent diff review with Codex's built-in reviewer (`codex review`, GPT-6.1 Sol) on the ChatGPT sign-in; installs the Codex CLI |
 | skill-finder | `skill-finder` | Finds the installed skill that fits a task (MCP `find_skills` or `skill-finder search`); installs the CLI from `seanGSISG/skill-finder`. Codex needs `codex mcp add skill-finder -- skill-finder` once |
 | stash | `stash` | Moves and shares files through Zipline (i.lsdmt.me): links with expiry, view limits, passwords |
-| write-pr-description | `write-pr-description` | Writes a PR body: summary, the repository's template sections, honest validation, reviewer guidance. Forked from Warp's common-skills; ship depends on it |
 | web-tool-routing | `web-tool-routing` | Picks Octen, Parallel or Tavily for each web task |
 | | `web-tool-setup` | Checks and installs the pack's CLIs and sign-ins |
 | | `octen-search` | Web and news search, multi-angle surveys (default search) |
