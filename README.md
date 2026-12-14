@@ -31,7 +31,7 @@ Anything already installed is brought up to date instead: CLIs upgrade, marketpl
 
 | Pack | Skill | What it does |
 |---|---|---|
-| council | `council`, `sol-loop`, `council-setup` | Cross-provider code review in a bounded loop, with a findings ledger |
+| council | `council`, `sol-loop`, `design-council`, `admin-ui`, `council-setup` | Cross-provider code and design review in a bounded loop, with a findings ledger; any Orca agent can be a seat |
 | ship | `argus-local`, `full-send`, `full-stop`, `file-pr`, `write-pr-description`, `babysit`, `takeover`, `modernize`, `leaving-pr-comments` | The whole PR flow: Argus review run locally before the push, filing, review rounds and the merge gate; `--cross` needs council |
 | fastapi-best-practices | `fastapi` | The FastAPI team's own conventions (vendored official skill) |
 | | `fastapi-app-patterns` | Settings, lifespan, database sessions, Entra ID/JWT auth, tests |
